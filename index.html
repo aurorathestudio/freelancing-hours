@@ -889,7 +889,8 @@ function renderRetainers() {
     if (left < -0.004) info.appendChild(el("span", "warn", fmtD(-left) + " days over"));
     else info.textContent = fmtD(Math.max(0, left)) + " days left";
     const inv = Number(B.invoicedDays) || 0;
-    info.append(" · " + (inv ? fmtD(inv) + " invoiced, " + fmtD(Math.max(0, usedDays - inv)) + " to invoice" : "nothing invoiced yet") + " · " + fmtMoney((Number(r.amount) || 0) * days) + " (" + fmtMoney(Number(r.amount) || 0) + "/day)");
+    const amt = Number(r.amount) || 0, perDay = r.unit === "hour" ? amt * hpd() : amt;
+    info.append(" · " + (inv ? fmtD(inv) + " invoiced, " + fmtD(Math.max(0, usedDays - inv)) + " to invoice" : "nothing invoiced yet") + " · " + fmtMoney(perDay * days) + " (" + (r.unit === "hour" ? fmtMoney(amt) + "/h = " + fmtMoney(perDay) + "/day" : fmtMoney(perDay) + "/day") + ")");
     const done = el("button", "btn-ghost", "Mark done"); done.type = "button";
     armButton(done, "Mark done", "Tap again to hide this package", () => { B.done = true; backend.saveState(); toast((r.label || p.name) + " marked done"); render(); });
     foot.append(info, done);
