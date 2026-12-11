@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.jpg" alt="Hours: time tracking for freelancers" width="100%">
+  <img src="banner.jpg" alt="Hours: time tracking for freelancers" width="100%">
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ Most time trackers are built for teams, need an account and cost a monthly fee. 
 
 ## What it does
 
-<img src="images/timer.jpg" alt="The timer and retainer meters" width="100%">
+<img src="timer.jpg" alt="The timer and retainer meters" width="100%">
 
 ### ⏱ One tap to start
 - Start, pause and stop a timer per client, with a short note on what you're working on.
@@ -38,28 +38,28 @@ Most time trackers are built for teams, need an account and cost a monthly fee. 
 - **Retainer blocks:** set "6 days for €5,400" and a meter shows days used and left. Start a new block when the next invoice goes out.
 - **Day packages:** sold 8 days of strategy work? Enter the days and track what's used, what's invoiced and what's still to invoice.
 
-<img src="images/summary.jpg" alt="Weekly summary and session log" width="100%">
+<img src="summary.jpg" alt="Weekly summary and session log" width="100%">
 
 ### ▤ See where the week went
 - Hours, days and money earned per day, week, month or all time, broken down by client and rate.
 - A clean session log grouped by day.
 - **Export to CSV** for invoices or your accounting tool.
 
-<img src="images/clients.jpg" alt="Clients and rates" width="100%">
+<img src="clients.jpg" alt="Clients and rates" width="100%">
 
 ### ✦ Your clients, your rates
 - Day rates, hourly rates or retainer blocks, and as many rates per client as you need (for example "Strategy" and "Workshops").
 - Choose your currency, how many hours make a day, and whether to round sessions up to 6, 15 or 30 minutes.
 - Archive finished clients without losing their history.
 
-<img src="images/sheet.jpg" alt="Sessions appearing in a Google Sheet" width="100%">
+<img src="sheet.jpg" alt="Sessions appearing in a Google Sheet" width="100%">
 
 ### ⇄ Live in your own Google Sheet (optional)
 - Connect a Google Sheet once, and every session appears as a row seconds after you stop the timer.
 - Edits and deletes are mirrored too, so the sheet always matches the tracker.
 - Build invoices, pivot tables or charts on top of it. It's your sheet, in your Drive.
 
-<img src="images/dark-mobile.jpg" alt="Dark mode and phone layout" width="100%">
+<img src="dark-mobile.jpg" alt="Dark mode and phone layout" width="100%">
 
 ### ☾ Day or night, desk or phone
 - Follows your system's light or dark mode automatically.
@@ -87,7 +87,7 @@ Send every session to a Google Sheet in your own Google Drive. The data goes str
 One-time setup, about 10 minutes:
 
 1. Open [sheets.new](https://sheets.new) to make a new Google Sheet and give it a name, for example "My hours".
-2. Go to **Extensions → Apps Script**. Delete the code that's there, paste in [`google-sheet/Code.gs`](google-sheet/Code.gs)
+2. Go to **Extensions → Apps Script**. Delete the code that's there, paste in [`Code.gs`](Code.gs)
    (or use the **Copy script** button in Hours), and click **Save**.
 3. Click **Deploy → New deployment**. Click the gear next to "Select type" and pick **Web app**.
    Set **Execute as: Me** and **Who has access: Anyone**, then click **Deploy**.
