@@ -62,6 +62,11 @@ h2 { font-size: 0.74rem; font-weight: 400; letter-spacing: 0.26em; text-transfor
 .muted { color: var(--muted); }
 .top { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 18px; border-bottom: 1px solid var(--fg); gap: 12px; flex-wrap: wrap; }
 .mode { font-size: 0.8rem; color: var(--muted); }
+.byline { display: block; margin-top: 10px; font-size: 0.68rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+.byline:hover { color: var(--fg); }
+.foot { text-align: center; padding: 28px 0 8px; border-top: 1px solid var(--line); font-size: 0.68rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--muted); display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.foot a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+.foot a:hover { color: var(--fg); border-color: var(--fg); }
 
 button, select, input { font: inherit; color: inherit; }
 input, select {
@@ -249,7 +254,7 @@ form.sheet .err { color: var(--live); font-size: 0.85rem; margin-right: auto; }
 <body>
 <div class="wrap">
   <header class="top">
-    <h1 class="brand">Hours</h1>
+    <div><h1 class="brand">Hours</h1><a class="byline" href="https://www.instagram.com/aurorathestudio/" target="_blank" rel="noopener">By Aurora Studio</a></div>
     <span class="mode" id="mode">Loading…</span>
   </header>
 
@@ -402,6 +407,10 @@ form.sheet .err { color: var(--live); font-size: 0.85rem; margin-right: auto; }
       </div>
     </div>
   </section>
+  <footer class="foot">
+    <span>Hours · By Aurora Studio</span>
+    <a href="https://www.instagram.com/aurorathestudio/" target="_blank" rel="noopener">Follow @aurorathestudio on Instagram</a>
+  </footer>
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
 <!-- Filled in from google-sheet/Code.gs by the "Copy script" button. -->
