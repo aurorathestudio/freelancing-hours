@@ -5,7 +5,7 @@
 <p align="center">
   <b>A calm, beautiful time tracker for freelancers and consultants.</b><br>
   Track time per client, watch your retainers fill up, and keep every session in your own Google Sheet.<br><br>
-  <a href="https://eemmw.github.io/freelancing-hours/"><b>Open Hours →</b></a>
+  <a href="https://aurorathestudio.github.io/freelancing-hours/"><b>Open Hours →</b></a>
   &nbsp;·&nbsp; <a href="#get-started">Get started</a>
   &nbsp;·&nbsp; <a href="#connect-a-google-sheet">Connect a Google Sheet</a>
 </p>
@@ -69,7 +69,7 @@ Most time trackers are built for teams, need an account and cost a monthly fee. 
 
 ## Get started
 
-**Use it online:** open **[eemmw.github.io/freelancing-hours](https://eemmw.github.io/freelancing-hours/)**, add your first client under *Clients & rates* and press **Start**.
+**Use it online:** open **[aurorathestudio.github.io/freelancing-hours](https://aurorathestudio.github.io/freelancing-hours/)**, add your first client under *Clients & rates* and press **Start**.
 
 **Or keep your own copy:** download `index.html` and open it in your browser. That's the whole app.
 
